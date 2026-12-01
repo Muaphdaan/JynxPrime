@@ -1,13 +1,13 @@
 {
-  "build": "2026.11.26.1649",
+  "build": "2026.11.30.1920",
   "version": "1.0.0",
-  "released": "2026-11-26",
-  "url": "https://github.com/Muaphdaan/JynxPrime/releases/download/v2026.11.26.1649/JynxPrime.zip",
-  "size": 122167407,
-  "sha256": "5f7be82229427e33ea2bff266364d312cd19d2f2ca5f9c897afa8551743e6fd3",
+  "released": "2026-11-30",
+  "url": "https://github.com/Muaphdaan/JynxPrime/releases/download/v2026.11.30.1920/JynxPrime.zip",
+  "size": 122189779,
+  "sha256": "13f415c06e4fa7ec6874b4355c029fdebce07c4e124008a3cb21608ae7633ae4",
   "setup": {
-    "url": "https://github.com/Muaphdaan/JynxPrime/releases/download/v2026.11.26.1649/JynxPrime-Setup.exe",
-    "size": 96480190,
-    "sha256": "90964d21c2346d92cccc00fb1c30c3b4c0c76e6ef04a1fa236f801fd9fdeb23a"
+    "url": "https://github.com/Muaphdaan/JynxPrime/releases/download/v2026.11.30.1920/JynxPrime-Setup.exe",
+    "size": 96494437,
+    "sha256": "aa1b366150ea23341b47c773e9f85dcb4e55dddb88f736ae75a7be7c0929f883"
   }
 }
